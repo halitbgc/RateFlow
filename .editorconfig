@@ -1,0 +1,16 @@
+root = true
+
+[*.cs]
+charset = utf-8
+indent_style = space
+indent_size = 4
+csharp_style_namespace_declarations = file_scoped:warning
+
+# EF Core tarafından üretilen migration dosyaları analizör kapsamı dışındadır.
+[**/Persistence/Migrations/*.cs]
+generated_code = true
+
+# Test projesi: Method_Scenario_Expected adlandırması ve ConfigureAwait gereksiz.
+[tests/**/*.cs]
+dotnet_diagnostic.CA1707.severity = none
+dotnet_diagnostic.CA2007.severity = none

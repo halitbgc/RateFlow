@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KurTakip.Core/KurTakip.Core.csproj" />
+    <Project Path="src/KurTakip.Infrastructure/KurTakip.Infrastructure.csproj" />
+    <Project Path="src/KurTakip.Worker/KurTakip.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KurTakip.Tests/KurTakip.Tests.csproj" />
+  </Folder>
+</Solution>
